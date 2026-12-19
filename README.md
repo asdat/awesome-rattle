@@ -22,6 +22,7 @@ A community guide to writing, running and checking programs in Rattle. Start wit
 
 | Project | Question | Evidence |
 | --- | --- | --- |
+| [Agent Guard](https://github.com/asdat/rattle-agent-guard) | Can an agent reuse a write approval for a different target? | [AnTT](https://github.com/asdat/rattle-agent-guard/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-guard/actions/workflows/check.yml) |
 | [Ledger](https://github.com/asdat/rattle-ledger) | Can a payment of 70 be refunded by 30 and then 41? | [AnTT](https://github.com/asdat/rattle-ledger/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ledger/actions/workflows/check.yml) |
 | [Economy](https://github.com/asdat-games/rattle-economy) | Can crafting, selling and dismantling create ore or coins? | [AnTT](https://github.com/asdat-games/rattle-economy/actions/workflows/native.yml) · [Z3](https://github.com/asdat-games/rattle-economy/actions/workflows/check.yml) |
 | [Escrow](https://github.com/asdat/rattle-escrow) | Can a seller release the buyer’s held funds to themselves? | [Native checks](https://github.com/asdat/rattle-escrow/actions/workflows/native.yml) |
