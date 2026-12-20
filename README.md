@@ -20,7 +20,11 @@ A community guide to writing, running and checking programs in Rattle. Start wit
 
 ## Applications
 
-[**Agent Runtime**](https://github.com/asdat/rattle-agent-runtime) combines Retry Guard, Circuit Breaker, Idempotency, Secret Guard, Sandbox, Workflow, Consensus, Data Firewall and Quota Pool in one decision. The MCP proxy adds delegation, escalation, agent routing, audit sequencing and receipt checks. [Open Playground](https://asdat.github.io/rattle-agent-runtime/) or [connect an agent](https://github.com/asdat/rattle-agent-runtime/blob/main/INTEGRATION.md).
+[**Agent Runtime**](https://github.com/asdat/rattle-agent-runtime) combines Retry Guard, Circuit Breaker, Idempotency, Secret Guard, Sandbox, Workflow, Consensus, Data Firewall and Quota Pool in one decision. The MCP proxy adds delegation, escalation, agent routing, audit sequencing and receipt checks. A lost response keeps the original ticket pending until an operator verifies the result. [Open Playground](https://asdat.github.io/rattle-agent-runtime/) or [connect an agent](https://github.com/asdat/rattle-agent-runtime/blob/main/INTEGRATION.md).
+
+The [1.0 release candidate](https://github.com/asdat/rattle-agent-runtime/releases/tag/v1.0.0-rc.1) adds reviewed policy batches, optional chat approvals and telemetry. Its proofs cover decision logic. Storage, transport and provider behavior require separate validation.
+
+[Team console tour](https://asdat.github.io/rattle-agent-runtime/team-guide.html) · [Private pilot](https://github.com/asdat/rattle-agent-runtime/tree/v1.0.0-rc.1/deploy) · [Retry experiments](https://github.com/asdat/rattle-agent-runtime/blob/v1.0.0-rc.1/RETRY.md)
 
 | Project | Question | Evidence |
 | --- | --- | --- |
