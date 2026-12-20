@@ -22,6 +22,7 @@ A community guide to writing, running and checking programs in Rattle. Start wit
 
 | Project | Question | Evidence |
 | --- | --- | --- |
+| [Approval](https://github.com/asdat/rattle-approval) | Can a reviewer veto an action after both votes but before the author uses the approval? | [AnTT](https://github.com/asdat/rattle-approval/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-approval/actions/workflows/check.yml) |
 | [Rate Limiter](https://github.com/asdat/rattle-rate-limiter) | How soon can an agent retry a request that costs five tokens when only three are left? | [AnTT](https://github.com/asdat/rattle-rate-limiter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-rate-limiter/actions/workflows/check.yml) |
 | [Permissions](https://github.com/asdat/rattle-permissions) | Can an analyst keep reading after an intermediate grant is revoked? | [AnTT](https://github.com/asdat/rattle-permissions/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-permissions/actions/workflows/check.yml) |
 | [AI Budget](https://github.com/asdat/rattle-ai-budget) | Can two agents share one spending cap without paying the same invoice twice? | [AnTT](https://github.com/asdat/rattle-ai-budget/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ai-budget/actions/workflows/check.yml) |
