@@ -22,6 +22,7 @@ A community guide to writing, running and checking programs in Rattle. Start wit
 
 | Project | Question | Evidence |
 | --- | --- | --- |
+| [Rate Limiter](https://github.com/asdat/rattle-rate-limiter) | How soon can an agent retry a request that costs five tokens when only three are left? | [AnTT](https://github.com/asdat/rattle-rate-limiter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-rate-limiter/actions/workflows/check.yml) |
 | [Permissions](https://github.com/asdat/rattle-permissions) | Can an analyst keep reading after an intermediate grant is revoked? | [AnTT](https://github.com/asdat/rattle-permissions/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-permissions/actions/workflows/check.yml) |
 | [AI Budget](https://github.com/asdat/rattle-ai-budget) | Can two agents share one spending cap without paying the same invoice twice? | [AnTT](https://github.com/asdat/rattle-ai-budget/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ai-budget/actions/workflows/check.yml) |
 | [Agent Guard](https://github.com/asdat/rattle-agent-guard) | Can an agent reuse a write approval for a different target? | [AnTT](https://github.com/asdat/rattle-agent-guard/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-guard/actions/workflows/check.yml) |
