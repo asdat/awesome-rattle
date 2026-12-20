@@ -20,8 +20,11 @@ A community guide to writing, running and checking programs in Rattle. Start wit
 
 ## Applications
 
+[**Agent Runtime**](https://github.com/asdat/rattle-agent-runtime) combines Retry Guard, Circuit Breaker, Idempotency, Secret Guard, Sandbox, Workflow, Consensus, Data Firewall and Quota Pool in one decision. [Try the local simulator](https://github.com/asdat/rattle-agent-runtime#try-it-locally) or [connect an agent](https://github.com/asdat/rattle-agent-runtime/blob/main/INTEGRATION.md).
+
 | Project | Question | Evidence |
 | --- | --- | --- |
+| [Agent Runtime](https://github.com/asdat/rattle-agent-runtime) | Can a single policy veto prevent both dispatch and spending when eight other checks pass? | [AnTT](https://github.com/asdat/rattle-agent-runtime/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-runtime/actions/workflows/check.yml) |
 | [Token Meter](https://github.com/asdat/rattle-token-meter) | How much does a request cost when input already includes cache hits? | [AnTT](https://github.com/asdat/rattle-token-meter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-token-meter/actions/workflows/check.yml) |
 | [Quota Pool](https://github.com/asdat/rattle-quota-pool) | Can an agent draw more than its limit from a shared pool? | [AnTT](https://github.com/asdat/rattle-quota-pool/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-quota-pool/actions/workflows/check.yml) |
 | [Usage Ledger](https://github.com/asdat/rattle-usage-ledger) | What happens when the same cumulative report arrives twice? | [AnTT](https://github.com/asdat/rattle-usage-ledger/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-usage-ledger/actions/workflows/check.yml) |
