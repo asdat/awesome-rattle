@@ -22,6 +22,9 @@ A community guide to writing, running and checking programs in Rattle. Start wit
 
 | Project | Question | Evidence |
 | --- | --- | --- |
+| [Token Meter](https://github.com/asdat/rattle-token-meter) | How much does a request cost when input already includes cache hits? | [AnTT](https://github.com/asdat/rattle-token-meter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-token-meter/actions/workflows/check.yml) |
+| [Quota Pool](https://github.com/asdat/rattle-quota-pool) | Can an agent draw more than its limit from a shared pool? | [AnTT](https://github.com/asdat/rattle-quota-pool/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-quota-pool/actions/workflows/check.yml) |
+| [Usage Ledger](https://github.com/asdat/rattle-usage-ledger) | What happens when the same cumulative report arrives twice? | [AnTT](https://github.com/asdat/rattle-usage-ledger/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-usage-ledger/actions/workflows/check.yml) |
 | [Kill Switch](https://github.com/asdat/rattle-kill-switch) | Can a job queued before an emergency stop run with its original ticket after restart? | [AnTT](https://github.com/asdat/rattle-kill-switch/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-kill-switch/actions/workflows/check.yml) |
 | [Approval](https://github.com/asdat/rattle-approval) | Can a reviewer veto an action after both votes but before the author uses the approval? | [AnTT](https://github.com/asdat/rattle-approval/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-approval/actions/workflows/check.yml) |
 | [Rate Limiter](https://github.com/asdat/rattle-rate-limiter) | How soon can an agent retry a request that costs five tokens when only three are left? | [AnTT](https://github.com/asdat/rattle-rate-limiter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-rate-limiter/actions/workflows/check.yml) |
